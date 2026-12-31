@@ -67,6 +67,87 @@
       ]
     },
     {
+      "method": "POST",
+      "path": "/api/v1/consent/agreements/verify",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/consents",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/consents/:recordId",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/consents/:recordId/report",
+      "charges": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/consent/consents/:recordId/verify",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/notices",
+      "charges": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/consent/notices",
+      "charges": []
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/consent/notices/:noticeId",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/notices/:noticeId",
+      "charges": []
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/consent/notices/:noticeId",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/requests",
+      "charges": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/consent/requests",
+      "charges": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/requests/:requestId",
+      "charges": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/consent/requests/agree",
+      "charges": [
+        {
+          "id": "api",
+          "creditType": "API_CREDIT",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/consent/stats",
+      "charges": []
+    },
+    {
       "method": "GET",
       "path": "/api/v1/credit",
       "charges": []
