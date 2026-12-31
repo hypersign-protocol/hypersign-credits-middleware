@@ -134,7 +134,13 @@
     {
       "method": "POST",
       "path": "/api/v1/consent/requests/agree",
-      "charges": []
+      "charges": [
+        {
+          "id": "api",
+          "creditType": "API_CREDIT",
+          "amount": 1
+        }
+      ]
     },
     {
       "method": "GET",
